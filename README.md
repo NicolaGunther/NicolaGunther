@@ -1,12 +1,18 @@
-# Unique Commit for NicolaGunther
+<!-- profile:generated -->
+# Hi, I'm NicolaGunther
 
-Random data: tttttttttt
-Date: 2026-08-11
+Software engineer focused on NicolaGunther and clean tooling.
 
-<!-- docs:development:14ee0b8f -->
-## Development
+### Projects
 
-Run the checks below before opening a pull request.
+| Repository | Description | Language |
+|---|---|---|
+| [spring-demo](https://github.com/NicolaGunther/spring-demo) | spring project | - |
 
-- Keep the diff focused on the reported issue.
-<!-- /docs:development:14ee0b8f -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicolaGunther&layout=compact&theme=merko" height="150" />
+
+<img src="https://streak-stats.demolab.com?user=NicolaGunther&theme=merko&hide_border=true" height="150" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NicolaGunther&theme=merko&hide_border=true" />
+
+![Profile views](https://komarev.com/ghpvc/?username=NicolaGunther&color=7F52FF)
